@@ -1,0 +1,285 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>JETOUR - Drive Your Future</title>
+    <link rel="stylesheet" href="styles.css">
+</head>
+<body>
+    <!-- Navigation -->
+    <nav class="navbar">
+        <div class="nav-container">
+            <div class="logo">
+                <div class="logo-text">
+                    <span class="logo-main">JETOUR</span>
+                    <span class="logo-sub">Drive Your Future</span>
+                </div>
+            </div>
+            <ul class="nav-menu">
+                <li><a href="#" data-page="home" class="nav-link active">Home</a></li>
+                <li><a href="#" data-page="vehicles" class="nav-link">Vehicles</a></li>
+                <li><a href="#" data-page="explore" class="nav-link">Explore</a></li>
+                <li><a href="#" data-page="about" class="nav-link">About Us</a></li>
+                <li><a href="#" data-page="contact" class="nav-link">Contact Us</a></li>
+            </ul>
+        </div>
+    </nav>
+
+    <!-- Pages Container -->
+    <div class="pages-container">
+        <!-- HOME PAGE -->
+        <div id="home" class="page active">
+            <div class="hero">
+                <video autoplay muted loop class="hero-video">
+                    <source src="https://hebbkx1anhila5yf.public.blob.vercel-storage.com/67f96a053dd5008f642435d4_67fe1c98667695c043e733a5_v-transcode-xYHii3nerJxY202qq9Ga1MsqkscF9f.mp4" type="video/mp4">
+                </video>
+                <div class="hero-overlay"></div>
+                <div class="hero-content">
+                    <h1 class="hero-title">QUALITY LIFE, ENJOY TRAVEL</h1>
+                    <div class="carousel-dots">
+                        <span class="dot active"></span>
+                        <span class="dot"></span>
+                        <span class="dot"></span>
+                    </div>
+                </div>
+            </div>
+        </div>
+
+        <!-- VEHICLES PAGE -->
+        <div id="vehicles" class="page">
+            <div class="vehicles-container">
+                <div class="vehicles-list">
+                    <h2>Our Fleet</h2>
+                    <div class="vehicle-item" data-vehicle="1">
+                        <div class="vehicle-icon">🚗</div>
+                        <div class="vehicle-info">
+                            <h3>JETOUR T1</h3>
+                            <p>Starting from QR 99000</p>
+                        </div>
+                    </div>
+                    <div class="vehicle-item" data-vehicle="2">
+                        <div class="vehicle-icon">🚗</div>
+                        <div class="vehicle-info">
+                            <h3>JETOUR DASHING (2WD)</h3>
+                            <p>Starting from QR 64000</p>
+                        </div>
+                    </div>
+                    <div class="vehicle-item" data-vehicle="3">
+                        <div class="vehicle-icon">🚗</div>
+                        <div class="vehicle-info">
+                            <h3>JETOUR T2 I-DM (2WD)</h3>
+                            <p>Starting from QR 149000</p>
+                        </div>
+                    </div>
+                    <div class="vehicle-item" data-vehicle="4">
+                        <div class="vehicle-icon">🚗</div>
+                        <div class="vehicle-info">
+                            <h3>JETOUR X70 PLUS</h3>
+                            <p>Starting from QR 64000</p>
+                        </div>
+                    </div>
+                    <div class="vehicle-item" data-vehicle="5">
+                        <div class="vehicle-icon">🚗</div>
+                        <div class="vehicle-info">
+                            <h3>JETOUR T2 (4WD)</h3>
+                            <p>Starting from QR 129000</p>
+                        </div>
+                    </div>
+                    <div class="vehicle-item" data-vehicle="6">
+                        <div class="vehicle-icon">🚗</div>
+                        <div class="vehicle-info">
+                            <h3>JETOUR X70FL</h3>
+                            <p>Starting from QR 69000</p>
+                        </div>
+                    </div>
+                    <div class="vehicle-item" data-vehicle="7">
+                        <div class="vehicle-icon">🚗</div>
+                        <div class="vehicle-info">
+                            <h3>JETOUR X90 PLUS</h3>
+                            <p>Starting from QR 96000</p>
+                        </div>
+                    </div>
+                    <div class="vehicle-item" data-vehicle="8">
+                        <div class="vehicle-icon">🚗</div>
+                        <div class="vehicle-info">
+                            <h3>JETOUR X50</h3>
+                            <p>Starting from QR 59000</p>
+                        </div>
+                    </div>
+                </div>
+
+                <div class="vehicle-detail">
+                    <div class="vehicle-showcase">
+                        <button class="carousel-btn prev" id="prevBtn">←</button>
+                        <img id="vehicleImage" src="/placeholder.svg?height=400&width=600" alt="Vehicle">
+                        <button class="carousel-btn next" id="nextBtn">→</button>
+                    </div>
+                </div>
+            </div>
+        </div>
+
+        <!-- EXPLORE PAGE -->
+        <div id="explore" class="page">
+            <div class="explore-container">
+                <h2>Explore</h2>
+                <div class="explore-grid">
+                    <div class="explore-item">
+                        <h3>COMPANY PROFILE</h3>
+                        <ul>
+                            <li><a href="#about">JETOUR BRAND</a></li>
+                            <li><a href="#about">HISTORY</a></li>
+                            <li><a href="#about">VISION</a></li>
+                        </ul>
+                    </div>
+                    <div class="explore-item">
+                        <h3>NEWS</h3>
+                        <ul>
+                            <li><a href="#">Latest Updates</a></li>
+                            <li><a href="#">Press Release</a></li>
+                            <li><a href="#">Events</a></li>
+                        </ul>
+                    </div>
+                    <div class="explore-item">
+                        <h3>VIDEO</h3>
+                        <ul>
+                            <li><a href="#">Product Videos</a></li>
+                            <li><a href="#">Testimonials</a></li>
+                            <li><a href="#">How-To Guides</a></li>
+                        </ul>
+                    </div>
+                    <div class="explore-item">
+                        <h3>GLOBAL PARTNERS</h3>
+                        <ul>
+                            <li><a href="#">Partner Network</a></li>
+                            <li><a href="#">Dealerships</a></li>
+                            <li><a href="#">Support Centers</a></li>
+                        </ul>
+                    </div>
+                </div>
+            </div>
+        </div>
+
+        <!-- ABOUT PAGE -->
+        <div id="about" class="page">
+            <div class="about-container">
+                <h2 class="about-title">About</h2>
+                
+                <div class="about-logo">
+                    <div class="about-logo-text">
+                        <span class="about-logo-main">JETOUR</span>
+                        <span class="about-logo-sub">Drive Your Future</span>
+                    </div>
+                </div>
+
+                <div class="about-content">
+                    <p><strong>Jetour</strong> is part of a globalized automobile group based in China with over 20 years of formidable experience in automotive engineering. The association boasts an array of self-owned and joint-venture brands, with its independent subsidiaries focusing on particular brands of vehicle segments in the market, such as <strong>Jetour</strong>. The group made their mark in the business in terms of evolving the technological aspect of their marques.</p>
+
+                    <p><strong>Jetour</strong> is the latest product of their two-decade commitment to building a brand that will stand out in the automotive industry with the intention to diversify its business to become a world-class brand, focusing on creating the best SUV models. It is a notable brand whose name is derived from the words "Jet" + "Tour" which means convenient + travel, translated in the Mandarin language. <strong>Jetour</strong> reflects the group's vision to manufacture the best SUV models that provide convenient journey to the passengers. Specifically designed to be stylish, unique, intelligent, spacious, and multi-functional, it is now ready to be seen and driven. <strong>Jetour</strong> is created for those who desire modern technology, comfort, adventure, and affordable luxury.</p>
+
+                    <p><strong>Jetour</strong> commits to creating the best luxury cars covering SUV/MPV/EV at an affordable price.</p>
+                </div>
+
+                <div class="brand-section">
+                    <h3>JETOUR BRAND</h3>
+                    <p>"JETOUR" is derived from "JET" and "TOUR," which translates to "convenient journey".</p>
+                    <button class="cta-button">START NOW</button>
+                </div>
+            </div>
+        </div>
+
+        <!-- CONTACT PAGE -->
+        <div id="contact" class="page">
+            <div class="contact-container">
+                <h2>Contact Us</h2>
+                
+                <div class="contact-content">
+                    <div class="contact-form">
+                        <h3>Ask us anything! We're here to help.</h3>
+                        <form id="contactForm">
+                            <div class="form-group">
+                                <label>NAME</label>
+                                <input type="text" placeholder="Enter your name" required>
+                            </div>
+                            <div class="form-group">
+                                <label>PHONE NUMBER</label>
+                                <input type="tel" placeholder="Enter your Phone no" required>
+                            </div>
+                            <div class="form-group">
+                                <label>EMAIL ADDRESS</label>
+                                <input type="email" placeholder="Enter your email" required>
+                            </div>
+                            <div class="form-group">
+                                <label>MESSAGE</label>
+                                <textarea placeholder="Message" rows="6" required></textarea>
+                            </div>
+                            <button type="submit" class="submit-btn">SUBMIT</button>
+                        </form>
+                    </div>
+
+                    <div class="contact-info">
+                        <div class="info-section">
+                            <h4>OUR OFFICES</h4>
+                            <p>Main Branch, Doha, B-Ring Road, Sana Signals</p>
+                        </div>
+                        <div class="info-section">
+                            <h4>WORKING HOURS</h4>
+                            <p>Saturday to Thursday from 09:00AM to 09:00PM<br>Fridays from 04:00PM to 09:00PM</p>
+                        </div>
+                        <div class="info-section">
+                            <h4>CONTACT</h4>
+                            <p><a href="mailto:info@jetourqatar.com">info@jetourqatar.com</a></p>
+                            <p><a href="tel:+97440413636">+974 40413636</a></p>
+                            <p><a href="tel:+97440413636">+974 40413636</a></p>
+                        </div>
+                    </div>
+                </div>
+
+                <div class="map-container">
+                    <iframe src="https://www.google.com/maps/embed?pb=!1m18!1m12!1m3!1d3528.4945346346935!2d51.47826!3d25.23152!2m3!1f0!2f0!3f0!3m2!1i1024!2i768!4f13.1!3m3!1m2!1s0x3e45d5c5c5c5c5c5%3A0x5c5c5c5c5c5c5c5c!2sDoha%2C%20Qatar!5e0!3m2!1sen!2s!4v1234567890" width="100%" height="400" style="border:0;" allowfullscreen="" loading="lazy" referrerpolicy="no-referrer-when-downgrade"></iframe>
+                </div>
+            </div>
+        </div>
+
+        <!-- VEHICLE DETAILS PAGE -->
+        <div id="vehicle-details" class="page">
+            <div class="vehicle-details-container">
+                <button class="back-btn" onclick="goToPage('vehicles')">← Back</button>
+                
+                <div class="vehicle-detail-header">
+                    <h2 id="detailVehicleName">Lite Off-Road SUV</h2>
+                </div>
+
+                <div class="vehicle-detail-showcase">
+                    <button class="carousel-btn prev" id="detailPrevBtn">←</button>
+                    <img id="detailVehicleImage" src="/placeholder.svg?height=500&width=700" alt="Vehicle">
+                    <button class="carousel-btn next" id="detailNextBtn">→</button>
+                </div>
+
+                <div class="vehicle-specs">
+                    <div class="spec-item">
+                        <span class="spec-value">4705 mm</span>
+                        <span class="spec-label">Length</span>
+                    </div>
+                    <div class="spec-item">
+                        <span class="spec-value">1967 mm</span>
+                        <span class="spec-label">Width</span>
+                    </div>
+                    <div class="spec-item">
+                        <span class="spec-value">1843 mm</span>
+                        <span class="spec-label">Height</span>
+                    </div>
+                </div>
+
+                <button class="cta-button">Test Drive</button>
+            </div>
+        </div>
+    </div>
+
+    <footer class="footer">
+        <p>&copy; 2025 JETOUR. All rights reserved. | Drive Your Future</p>
+    </footer>
+
+    <script src="script.js"></script>
+</body>
+</html>
